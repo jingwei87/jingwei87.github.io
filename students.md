@@ -16,7 +16,7 @@ order: 3
 * **Zhou, Xinyi**, Sep 2026–present
 * **Li, Haohao**, Sep 2026–present
 * **Yao, Peng**, Sep 2025–present
-* **Zhu, Zixian**, Sep 2025–present
+* **Zhu, Zhixian**, Sep 2025–present
 * **Sun, Jia**, Sep 2025–present
 * **Shi, Xianglong**, Sep 2025–present
 * **Wang, Ziyu**, Sep 2024–present

@@ -9,11 +9,11 @@ order: 1
 
 * Jia Zhao, Yanjing Ren, Xianglong Shi, **Jingwei Li**, and Patrick P. C. Lee, "EthCache: A Workload-Aware, Unified Key-Value Cache for Ethereum," in *Proceedings of the International Conference on Networking, Architecture, and Storage (NAS)*, 2026.
 
-* Wenqi Zhang, Xiong Li, Ruyu Yan, **Jingwei Li**, Ting Chen, Jinjun Chen, and Xiaosong Zhang, "[Achieving Efficient, Privacy-Preserving and Secure Verifiable Outsourced Database](https://doi.org/10.1109/TKDE.2026.3726971)," *IEEE Transactions on Knowledge and Data Engineering*, vol. 38, no. 11, pp. 7248-7262, 2026.
+* Wenqi Zhang, Xiong Li, Ruyu Yan, **Jingwei Li**, Ting Chen, Jinjun Chen, and Xiaosong Zhang, "Achieving Efficient, Privacy-Preserving and Secure Verifiable Outsourced Database," *IEEE Transactions on Knowledge and Data Engineering*, vol. 38, no. 11, pp. 7248-7262, 2026.
 
-* Jinbo Wang, Ruijin Wang, Zengpeng Li, Fengli Zhang, **Jingwei Li**, and Xiong Li, "[A Byzantine-Robust Secure Federated Learning Scheme in Heterogeneous Data](https://doi.org/10.1109/TIFS.2026.3714122)," *IEEE Transactions on Information Forensics and Security*, vol. 21, pp. 7287-7300, 2026.
+* Jinbo Wang, Ruijin Wang, Zengpeng Li, Fengli Zhang, **Jingwei Li**, and Xiong Li, "A Byzantine-Robust Secure Federated Learning Scheme in Heterogeneous Data," *IEEE Transactions on Information Forensics and Security*, vol. 21, pp. 7287-7300, 2026.
 
-* Fang Zou, Jia Zhang, **Jingwei Li**, Dayan Wu, Xiong Li, Hongwei Li, Ting Chen, and Xiaosong Zhang, "[TrustSearch: Toward Secure and Efficient Reverse Image Search via SGX](https://doi.org/10.1109/TIFS.2026.3696201)," *IEEE Transactions on Information Forensics and Security*, vol. 21, pp. 5207-5220, 2026.
+* Fang Zou, Jia Zhang, **Jingwei Li**, Dayan Wu, Xiong Li, Hongwei Li, Ting Chen, and Xiaosong Zhang, "TrustSearch: Toward Secure and Efficient Reverse Image Search via SGX," *IEEE Transactions on Information Forensics and Security*, vol. 21, pp. 5207-5220, 2026.
 
 * Yanjing Ren, **Jingwei Li**, and Patrick P. C. Lee, "SACK: Shielding Dynamic Attribute-based Access Control in Persistent Key-Value Stores," *Proceedings of the VLDB Endowment (PVLDB)*, vol. 19, no. 6, pp. 1128-1141, 2026.
 
@@ -21,7 +21,7 @@ order: 1
 
 # 2025
 
-* Yongzhao Zhang, Yuqiao Yang, Zhiwei Chen, Zhongjie Wu, Ting Chen, Jun Li, Jie Yang, Guowen Xu, Wenhao Liu, Xiaosong Zhang, **Jingwei Li**, Yu Jiang, and Zhuo Su, "[A Practical DoS Attack on Commercial UWB Ranging Systems](https://doi.org/10.1109/TMC.2025.3569972)," *IEEE Transactions on Mobile Computing*, vol. 24, no. 10, pp. 10492-10509, 2025.
+* Yongzhao Zhang, Yuqiao Yang, Zhiwei Chen, Zhongjie Wu, Ting Chen, Jun Li, Jie Yang, Guowen Xu, Wenhao Liu, Xiaosong Zhang, **Jingwei Li**, Yu Jiang, and Zhuo Su, "A Practical DoS Attack on Commercial UWB Ranging Systems," *IEEE Transactions on Mobile Computing*, vol. 24, no. 10, pp. 10492-10509, 2025.
 
 * Yan Wang, Sheng Cao, Jingwei Li, and Xiaosong Zhang, "A Unified Framework for Hybrid Network Intrusion Detection," *IEEE Transactions on Network and Service Management*, vol. 12, no. 6, pp. 5328-5347, 2025.
 
