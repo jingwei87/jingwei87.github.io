@@ -5,78 +5,45 @@ permalink: /students/
 order: 3
 ---
 
-# PhD Students
+# Current Students
 
-* **Yang, Jingyuan**, Sep 2022-now
+## PhD Students
 
-# Graduate Students
+* **Yang, Jingyuan**, Sep 2024–present
 
-* **Wu, Jun**, Sep 2023-now
+## Master's Students
 
-* **Zhang, Jia**, Sep 2023-now
-
-* **Wang, Ziyu**, Sep 2024-now
-
-* **Zou, Fang**, Sep 2024-now
-
-* **Sun, Jia**, Sep 2025-now
-
-* **Shi, Xianglong**, Sep 2025-now
-
-* **Zhu, Zixian**, Sep 2025-now
-
-* **Yao, Peng**, Sep 2025-now
-
-# Undergraduate Students
-
-* **Zhang, Zeru**, Oct 2023-now
-
----
+* **Zhou, Xinyi**, Sep 2026–present
+* **Li, Haohao**, Sep 2026–present
+* **Yao, Peng**, Sep 2025–present
+* **Zhu, Zhixian**, Sep 2025–present
+* **Sun, Jia**, Sep 2025–present
+* **Shi, Xianglong**, Sep 2025–present
+* **Wang, Ziyu**, Sep 2024–present
+* **Zou, Fang**, Sep 2024–present
 
 # Alumni
 
-# Graduate Students
+## Master's Students
 
-* **Wu, Ruilin**, Master, Sep 2022-Jun 2025
-  * First employment: 阿里云
+* **Wu, Jun**, Sep 2023–Jun 2026; joined Alibaba Cloud.
+* **Zhang, Jia**, Sep 2023–Jun 2026; joined Huawei in Shanghai.
+* **Wu, Ruilin**, Sep 2022–Jun 2025; joined Alibaba Cloud.
+* **Yang, Jingyuan**, Sep 2022–Jun 2024; entered the PhD program early at UESTC.
+* **Xiao, Hengying**, Sep 2021–Jun 2024; joined Empyrean Technology (华大九天).
+* **Xia, Wenniu**, Sep 2020–Jun 2023; entered the civil service in Nantong, Jiangsu.
+* **Tang, Xingpeng**, Sep 2020–Jun 2023; joined TP-Link.
+* **Ren, Yanjing**, Sep 2019–Jun 2022; pursued a PhD at the Chinese University of Hong Kong.
+* **Huang, Suyu**, Sep 2019–Jun 2022; joined Ant Financial.
 
-* **Xiao, Hengying**, Master, Sep 2021-Jun 2024
-  * First employment: 华大九天
+## Selected Undergraduate Students
 
-* **Ren, Yanjing**, Master, Sep 2019-Jun 2022
-  * First employment: PhD student in The Chinese University of Hong Kong
-
-* **Huang, Suyu**, Master, Sep 2019-Jun 2022
-  * First employment: 蚂蚁金服
-
-* **Xia, Wenniu**, Master, Sep 2020-Jun 2023
-  * First employment: 南通市公务员
-
-* **Tang, Xingpeng**, Master, Sep 2020-2023
-  * First employment: TP-Link
-
-# Selective Undergraduate Students
-
-* **Zou, Fang**, Apr 2022-July 2024
-  * First employment: Master student in 电子科技大学
-
-* **Zhang, Ran**, Sep 2021-Jun 2022
-  * First employment: Master student in 电子科技大学
-
-* **Wei, Guoli**, Sep 2019-Sep 2021
-  * First employment: Master student in 中国科学技术大学
-
-* **Liang, Jiacheng**, Dec 2019-Sep 2021
-  * First employment: PhD student in Pennsylvania State University
-
-* **Wei, Yake**, Nov 2018-Sep 2020
-  * First employment: Phd student in 中国人民大学
-
-* **Ren, Yanjing**, Sep 2017-Sep 2019
-  * First employment: Master student in 电子科技大学
-
-* **Tan, Chufeng**, Mar 2017-Sep 2018
-  * First employment: Master student in 电子科技大学
-
-* **Wei, Siqian**, Jun 2018-Mar 2019
-  * First employment: 今日头条
+* **Zhang, Zeru**, Oct 2023–Mar 2025; pursued a master's degree at the University of Science and Technology of China (USTC).
+* **Zou, Fang**, Apr 2022–Jun 2024; pursued a master's degree at UESTC.
+* **Zhang, Ran**, Sep 2021–Jun 2022; pursued a master's degree at UESTC and entered the PhD program early in Sep 2024.
+* **Wei, Guoli**, Sep 2019–Sep 2021; pursued a master's degree at USTC.
+* **Liang, Jiacheng**, Dec 2019–Sep 2021; pursued a PhD at Pennsylvania State University.
+* **Wei, Yake**, Nov 2018–Sep 2020; pursued a PhD at Renmin University of China.
+* **Wei, Siqian**, Jun 2018–Mar 2019; joined Toutiao.
+* **Ren, Yanjing**, Sep 2017–Sep 2019; pursued a master's degree at UESTC.
+* **Tan, Chufeng**, Mar 2017–Sep 2018; pursued a master's degree at UESTC.
