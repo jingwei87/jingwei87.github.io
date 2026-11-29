@@ -10,7 +10,9 @@ His research focuses on **data storage security**, which aims to improve the ubi
 
 * Analyzing practical implications of theoretical results: Exploring how fundamental theoretical findings influence real-world systems and providing new insights to guide the design of secure storage systems.
 
-A selected list of papers in storage and security is shown below. 
+Selected papers in storage and security ([full publication list]({{ '/publications/' | relative_url }})):
+
+* **[VLDB'26]** Yanjing Ren, Jingwei Li, and Patrick P. C. Lee. [SACK: Shielding Dynamic Attribute-based Access Control in Persistent Key-Value Stores](https://www.vldb.org/pvldb/vol19/p1128-ren.pdf). PVLDB 19(6), 1128–1141, 2026.
 
 * **[ATC'25]** Jingyuan Yang, Jun Wu, Ruilin Wu, Jingwei Li, Patrick P. C. Lee, Xiong Li, and Xiaosong Zhang. ShieldReduce: Fine-Grained Shielded Data Reduction. In Proc. of USENIX ATC, 2025. 
 
